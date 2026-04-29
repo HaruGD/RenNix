@@ -1,0 +1,37 @@
+{
+  "name": "rennix-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && node scripts/dev-server.mjs",
+    "desktop": "npm run build && node scripts/run-electron.mjs",
+    "build": "tsc",
+    "package": "npm run build && electron-builder --win --x64",
+    "watch": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "main": "electron/main.cjs",
+  "build": {
+    "appId": "com.rennix.studio",
+    "productName": "RenNix Studio",
+    "files": [
+      "dist/**/*",
+      "index.html",
+      "src/styles.css",
+      "electron/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^36.0.0",
+    "electron-builder": "^26.0.0",
+    "typescript": "^5.8.0"
+  }
+}

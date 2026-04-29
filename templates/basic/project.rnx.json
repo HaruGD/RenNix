@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "name": "MyGame",
+  "language": {
+    "id": "rnx",
+    "version": "0.1"
+  },
+  "target": {
+    "id": "rennix-native",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "game": "game",
+    "assets": "assets",
+    "build": "build",
+    "cache": ".rennix/cache"
+  },
+  "game": {
+    "startLabel": "start",
+    "resolution": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "buildProfiles": [
+    {
+      "id": "debug",
+      "name": "Debug",
+      "outputPath": "build/debug"
+    },
+    {
+      "id": "release",
+      "name": "Release",
+      "outputPath": "build/release"
+    }
+  ]
+}
